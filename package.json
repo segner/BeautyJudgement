@@ -1,0 +1,28 @@
+{
+  "name": "beautyjudgement-export",
+  "version": "1.0.0",
+  "description": "Export tool for BeautyJudgement Firestore database",
+  "type": "module",
+  "main": "export-data.js",
+  "scripts": {
+    "export:json": "node export-data.js --format json",
+    "export:csv": "node export-data.js --format csv",
+    "export:with-images": "node export-data.js --format json --include-images",
+    "export:preview": "node export-data.js --format json --max-records 5"
+  },
+  "keywords": [
+    "firebase",
+    "firestore",
+    "export",
+    "csv",
+    "json"
+  ],
+  "author": "segner",
+  "license": "MIT",
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
